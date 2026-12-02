@@ -12,6 +12,7 @@
     "seed": "node --env-file=.env.local scripts/seed.mjs",
     "seed:orders": "node --env-file=.env.local scripts/seed-orders.mjs",
     "products:clear": "node --env-file=.env.local scripts/clear-products.mjs",
+    "customers:clear": "node --env-file=.env.local scripts/clear-customers.mjs",
     "import:bureau": "node --env-file=.env.local scripts/import-credit-bureau.mjs",
     "lint": "next lint",
     "seed:demo": "node --env-file=.env.local scripts/seed-demo.mjs",
